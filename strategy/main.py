@@ -19,6 +19,11 @@ Install: pip install MetaTrader5 numpy requests
 import logging
 from engine import StrategyEngine
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s — %(message)s",
